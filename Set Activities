@@ -1,0 +1,49 @@
+# Activity 1 
+
+numbers = [1, 2, 2, 3, 4, 4, 5]
+
+# Convert to set to get unique values
+unique_numbers = set(numbers)
+
+print(unique_numbers) 
+# Output: {1, 2, 3, 4, 5}
+
+
+# Activity 2 
+
+fruits = {"apple", "banana"}
+
+# Add "orange"
+fruits.add("orange")
+
+# Remove "banana"
+fruits.remove("banana")
+
+print(fruits)
+
+
+# Activity 3 
+
+A = {1, 2, 3}
+B = {3, 4, 5}
+
+# Find Union
+print(A | B) # Output: {1, 2, 3, 4, 5}
+
+# Find Intersection
+print(A & B) # Output: {3}
+
+
+# Activity 4 
+
+classA = {"John", "Ana", "Mark"}
+classB = {"Ana", "Mark", "Liza"}
+
+# Find students in BOTH classes (Intersection)
+both = classA & classB
+print(f"Students in both: {both}")
+
+# Find ALL students (Union)
+all_students = classA | classB
+print(f"All unique students: {all_students}")
+
